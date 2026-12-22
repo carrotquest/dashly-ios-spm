@@ -15,8 +15,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "DashlySDK",
-            url: "https://github.com/carrotquest/dashly-ios-spm/releases/download/3.6.1/DashlySDK.xcframework.zip",
-            checksum: "c6c02852c33e979709d2802d5e871231c3a3a9d94393d4eda6739d963a051d41"
+            url: "https://github.com/carrotquest/dashly-ios-spm/releases/download/3.6.2/DashlySDK.xcframework.zip",
+            checksum: "65ffb656c114c15229da60c0bc0bc23e069223d049855036bb50f31fd1689429"
         ),
     ]
 )
